@@ -1,8 +1,7 @@
+<img width="1584" height="396" alt="Black and Gold Bold Legal Advisor LinkedIn Banner" src="https://github.com/user-attachments/assets/842ef2b3-357b-4c2e-a384-b5f33a740c69" />
+
 <!-- ===================== HEADER ===================== -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=D%20Dilli%20Babu&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=200&section=header&text=D%20Dilli%20Babu&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-</picture>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&pause=1200&center=true&vCenter=true&width=720&lines=Full+Stack+Developer;UI%2FUX+Focused+Engineer;Building+Scalable+Web+Applications;Exploring+AI+and+Interactive+Systems" />
