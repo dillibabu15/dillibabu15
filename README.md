@@ -27,6 +27,7 @@ I enjoy working on real-world projects that emphasize **code quality, usability,
 ## 🛠️ Tech Stack
 
 ### 🚀 Languages & Core Web
+
 <p align="left">
   <img src="https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54" alt="Python" />
@@ -37,6 +38,7 @@ I enjoy working on real-world projects that emphasize **code quality, usability,
 </p>
 
 ### 🌐 Frameworks & Libraries
+
 <p align="left">
   <img src="https://img.shields.io/badge/React-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next_JS-black?style=flat&logo=next.js&logoColor=white" alt="Next.js" />
@@ -47,6 +49,7 @@ I enjoy working on real-world projects that emphasize **code quality, usability,
 </p>
 
 ### 📊 Data Science & Machine Learning
+
 <p align="left">
   <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
@@ -56,6 +59,7 @@ I enjoy working on real-world projects that emphasize **code quality, usability,
 </p>
 
 ### 💾 Databases, DevOps & Tools
+
 <p align="left">
   <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
@@ -74,7 +78,7 @@ I enjoy working on real-world projects that emphasize **code quality, usability,
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=dillibabu15&theme=synthwave&hide_border=false" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dillibabu15&theme=synthwave" width="100%" />
 </p>
 
 ---
